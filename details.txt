@@ -1,0 +1,607 @@
+🚀 1. APP LAUNCH FLOW
+App Open
+  ↓
+Splash Screen
+  ↓
+Login / Sign Up
+  ↓
+Onboarding (Preferences)
+
+Onboarding Includes:
+
+Travel interests (Nature, Food, Adventure, Fitness)
+
+Budget range
+
+Fitness tracking permission
+
+Location permission
+
+🏠 2. HOME PAGE FLOW
+Home Page
+  ↓
+User sees:
+- Greeting
+- Search / AI Prompt
+- Budget Planner
+- Community Highlights
+- Fitness Snapshot
+
+From Home, user can go to:
+
+AI Plan Page
+
+Manual Plan Page
+
+Community Page
+
+Fitness Page
+
+Profile Page
+
+🤖 3. AI PLAN CREATION FLOW (CORE FLOW)
+Home / Plan Button
+  ↓
+AI Plan Page
+  ↓
+User enters:
+- Destination (e.g. Mussoorie)
+- Budget
+- Duration
+- Preferences
+  ↓
+Click "Generate AI Plan"
+
+🌐 4. BACKGROUND PROCESS FLOW (INVISIBLE TO USER)
+Generate AI Plan
+  ↓
+Web Crawling / Scraping Starts
+  ↓
+Fetch:
+- Hotels
+- Places
+- Restaurants
+- Images
+- Tips
+  ↓
+Gemini AI Processes Data
+  ↓
+Structured Plan Generated
+
+🏔️ 5. AI PLAN RESULT FLOW (MAIN EXPERIENCE)
+Destination Hero Section
+  ↓
+Image Carousel (Multiple Images)
+  ↓
+Destination Description
+  ↓
+Trip Overview (Budget, Days, Fitness Level)
+  ↓
+Day Load Indicator
+
+🏨 6. HOTELS EXPLORATION FLOW
+Hotels Section (Cards)
+  ↓
+User taps Hotel Card
+  ↓
+Hotel Detail Page
+  ↓
+Image Carousel
+Description
+Amenities
+Map
+Booking Link
+
+📍 7. PLACES EXPLORATION FLOW
+Famous Places Section
+  ↓
+User taps Place Card
+  ↓
+Place Detail Page
+  ↓
+Image Gallery
+Description
+History
+Best Time
+Map
+Tips
+
+🍜 8. FOOD & RESTAURANT FLOW
+Food / Restaurant Section
+  ↓
+User taps Food Card
+  ↓
+Food Detail Page
+  ↓
+Images
+Must-Try Dishes
+Cost
+Maps / Booking Link
+
+📅 9. DAY-WISE ITINERARY FLOW
+Day-wise Itinerary
+  ↓
+Expandable Day Cards
+  ↓
+Per Day:
+- Places
+- Routes
+- Walking Distance
+- Food
+- Cost
+
+🔄 10. SMART AI RE-PLANNING FLOW
+User taps:
+- Replace Hotel
+- Replace Place
+- Reduce Budget
+- Add Day
+  ↓
+AI Recalculates Plan
+  ↓
+Updated Sections Displayed
+
+🏃‍♂️ 11. FITNESS TRACKING FLOW
+Trip Starts
+  ↓
+Prompt: Start Fitness Tracking
+  ↓
+Fitness Session Active
+  ↓
+Track:
+- Steps
+- Distance
+- Calories
+- Routes
+  ↓
+Daily Summary
+
+🧠 12. AI FITNESS INSIGHTS FLOW
+End of Day / Trip
+  ↓
+AI Analyzes Fitness Data
+  ↓
+Shows:
+- Fitness Score
+- Fatigue Alerts
+- Rest Suggestions
+
+👥 13. COMMUNITY FLOW
+Community Page
+  ↓
+Browse Posts
+  ↓
+Tap Post
+  ↓
+Post Detail Page
+  ↓
+Image Carousel
+Experience Text
+Comments
+
+Community Actions:
+
+Like
+
+Comment
+
+Save
+
+Share
+
+Use This Plan
+
+📤 14. CREATE COMMUNITY POST FLOW
+Create Post
+  ↓
+Add:
+- Destination
+- Budget
+- Description
+- Multiple Images
+  ↓
+Publish
+
+📌 15. SAVE & BOOKING FLOW
+User clicks Booking Link
+  ↓
+Marked as "Pending Booking"
+  ↓
+Reminder Later
+
+📴 16. OFFLINE FLOW
+Download Trip
+  ↓
+Offline Access:
+- Itinerary
+- Hotels
+- Places
+- Fitness Summary
+
+👤 17. PROFILE & HISTORY FLOW
+Profile Page
+  ↓
+View:
+- Trips
+- Fitness History
+- Saved Plans
+- Community Posts
+
+🔚 18. END OF TRIP FLOW
+Trip Ends
+  ↓
+Trip Summary
+  ↓
+AI Trip Report
+  ↓
+Option to Share to Community
+
+🔁 ONE-LINE COMPLETE FLOW
+
+User → AI Plan → Web Data → Visual Exploration → Fitness Tracking → Community Sharing
+
+
+🌍 PROJECT DETAILS
+AI-Powered Traveling Guide Application
+📌 1. Project Title
+
+AI-Powered Traveling Guide App
+
+(You can replace with your app name like TripWeave / RoamIQ / Planora if finalized)
+
+🎯 2. Problem Statement
+
+Planning a trip is often time-consuming, confusing, and unreliable.
+Travelers face problems like:
+
+Scattered information across multiple websites
+
+Fake or outdated hotel and place details
+
+Difficulty planning within a fixed budget
+
+No clear idea about walking distance, fitness load, or daily fatigue
+
+No single platform combining planning, exploration, fitness, and community experience
+
+💡 3. Solution Overview
+
+The AI-Powered Traveling Guide App solves these problems by providing:
+
+AI-generated personalized trip plans
+
+Real travel data fetched from the web
+
+Image-rich, Pinterest-style exploration
+
+Separate detailed pages for hotels, places, and food
+
+Trip-based fitness tracking
+
+Community sharing of real travel experiences
+
+👉 The app acts as a smart travel companion, not just a planner.
+
+🧠 4. Core Idea
+
+“Plan smarter, explore deeper, travel healthier.”
+
+The app uses AI (Gemini API) and web-scraped travel data to generate intelligent travel plans that are:
+
+Budget-friendly
+
+Fitness-aware
+
+Visually rich
+
+Easy to customize
+
+🏗️ 5. System Architecture (High Level)
+Frontend
+
+Flutter (Mobile App)
+
+Modern UI (Material 3)
+
+Pinterest-style image layouts
+
+Backend
+
+API-based architecture
+
+Web crawling / scraping services
+
+Image fetching & caching
+
+Database for users, trips, posts, fitness data
+
+AI Layer
+
+Gemini API for:
+
+Plan generation
+
+Data summarization
+
+Ranking hotels & places
+
+Fitness insights
+
+🤖 6. AI Trip Planning Module
+Features:
+
+User enters:
+
+Destination
+
+Budget
+
+Duration
+
+Preferences (Nature, Food, Fitness, etc.)
+
+AI fetches real data from web sources
+
+Generates:
+
+Destination overview
+
+Day-wise itinerary
+
+Hotels, places, restaurants
+
+Supports:
+
+AI Plan
+
+Manual Plan
+
+Smart re-planning
+
+🌐 7. Web-Data Integration
+
+Data fetched using web crawling / scrolling
+
+Sources:
+
+Travel blogs
+
+Tourism websites
+
+Public travel portals
+
+AI cleans and summarizes data
+
+Shows disclaimer for transparency
+
+🖼️ 8. Visual Exploration (UI/UX)
+
+Destination hero image carousel
+
+Multiple images for:
+
+Hotels
+
+Places
+
+Restaurants
+
+Pinterest-style card layouts
+
+Smooth animations and transitions
+
+Full-screen image viewer
+
+🏨 9. Hotels, Places & Food Module
+
+Each category has:
+
+List page with image cards
+
+Separate detail page with:
+
+Multiple images
+
+Detailed description
+
+Map location
+
+External booking / Google Maps link
+
+📅 10. Itinerary Management
+
+Day-wise expandable itinerary
+
+Walking distance per day
+
+Travel time estimation
+
+Day load indicator:
+
+Light / Moderate / Heavy
+
+AI suggestions for rest and pacing
+
+🏃‍♂️ 11. Fitness Tracking Module
+Unique Feature of the App
+
+Fitness tracking activates only during trips
+
+Tracks:
+
+Steps
+
+Distance
+
+Calories
+
+Active time
+
+GPS route tracking
+
+Elevation tracking (for hills)
+
+Daily and trip-level fitness summary
+
+🧠 12. AI Fitness Insights
+
+AI analyzes:
+
+Fitness data
+
+Itinerary difficulty
+
+Provides:
+
+Fatigue alerts
+
+Rest & hydration reminders
+
+Trip fitness score
+
+Helps users stay healthy while traveling
+
+👥 13. Community Module
+
+Pinterest-style community feed
+
+Users can:
+
+Share AI plans
+
+Share manual plans
+
+Upload real trip experiences
+
+Support for:
+
+Multiple image upload
+
+Image carousel
+
+Likes, comments, replies
+
+Save & reuse plans
+
+AI trust score on shared plans
+
+📱 14. Navigation Structure
+
+Bottom Navigation Bar:
+
+Home
+
+Plan
+
+Community
+
+Fitness
+
+Profile
+
+Simple, clean, and user-friendly.
+
+🔐 15. Security & Privacy
+
+Explicit permission handling
+
+User control over:
+
+Location tracking
+
+Fitness tracking
+
+Secure data storage
+
+No tracking without consent
+
+📴 16. Offline Support
+
+Download trips for offline use
+
+Offline itinerary access
+
+Offline fitness tracking
+
+Auto sync when online
+
+🎯 17. Target Users
+
+Solo travelers
+
+Budget travelers
+
+Fitness & trekking enthusiasts
+
+Students & backpackers
+
+Families planning trips
+
+🏆 18. Innovation & Uniqueness
+
+AI + Web Data integration
+
+Trip-based fitness tracking
+
+Pinterest-style exploration
+
+Community + AI trust system
+
+Smart re-planning
+
+🚀 19. Future Enhancements
+
+AR navigation for places
+
+Voice-based AI assistant
+
+Real-time weather & crowd data
+
+Hotel price comparison
+
+International travel support
+
+🏁 20. Conclusion
+Waiting for connection from debug service on Chrome...                 \
+PS C:\Users\rohit\OneDrive\Desktop\visit> cd "C:\Users\rohit\OneDrive\Desktop\visit"
+>> .\fix-and-run.ps1
+.\fix-and-run.ps1 : File C:\Users\rohit\OneDrive\Desktop\visit\fix-and-run.ps1 cannot be loaded 
+because running scripts is disabled on this system. For more information, see 
+about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:2 char:1
++ .\fix-and-run.ps1
++ ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+PS C:\Users\rohit\OneDrive\Desktop\visit>  flutter run -d chrome
+Resolving dependencies... 
+Downloading packages... 
+  _fe_analyzer_shared 91.0.0 (94.0.0 available)
+  analyzer 8.4.1 (10.0.2 available)
+  characters 1.4.0 (1.4.1 available)
+  matcher 0.12.17 (0.12.18 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.1 available)
+  test 1.26.3 (1.29.0 available)
+  test_api 0.7.7 (0.7.9 available)
+  test_core 0.6.12 (0.6.15 available)
+Got dependencies!
+9 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Launching lib\main.dart on Chrome in debug mode...
+Flutter failed to delete a directory at "build\flutter_assets". The flutter tool cannot access thefile or directory.
+Please ensure that the SDK and/or project is installed in a location that has read/write
+permissions for the current user.
+Waiting for connection from debug service on Chrome...                 -
+PS C:\Users\rohit\OneDrive\Desktop\visit>
+The AI-Powered Traveling Guide App is a complete travel ecosystem that:
+
+Simplifies trip planning
+
+Enhances exploration
+
+Promotes healthy travel
+
+Builds a trusted travel community
+
+It is scalable, innovative, and ready for real-world use.
